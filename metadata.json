@@ -1,0 +1,6 @@
+{
+  "name": "Smart Traffic AI",
+  "description": "Adaptive Traffic Light Control & Smart City Traffic Management Platform utilizing simulated IoT sensors and generative AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
